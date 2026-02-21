@@ -1,0 +1,158 @@
+/* Custom Minimal & Unique UI settings */
+
+/* Thematic Specs: 
+   Primary: Sleek Black (#111111)
+   Secondary: Soft Lilac/Purple (#9b5de5)
+   Background: Clean off-white and subtle gradients
+*/
+
+/* Apply background to the entire app */
+.stApp {
+    background-color: #f7f9fc;
+    background-image: radial-gradient(circle at 15% 50%, rgba(155, 93, 229, 0.05), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(0, 245, 212, 0.05), transparent 25%);
+    font-family: 'Inter', 'Outfit', 'Roboto', sans-serif;
+}
+
+/* Typography Overrides */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Outfit', 'Inter', sans-serif;
+    color: #111111;
+    font-weight: 700;
+}
+
+p,
+span,
+div {
+    color: #333333;
+}
+
+/* Minimalist Metric Cards */
+[data-testid="stMetric"] {
+    background: #ffffff !important;
+    border-radius: 16px !important;
+    border: 1px solid #eaeaea !important;
+    padding: 1.5rem !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.03) !important;
+}
+
+/* Make metric labels subtle */
+[data-testid="stMetricLabel"] {
+    color: #666666 !important;
+    font-weight: 500 !important;
+    font-size: 0.95rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+[data-testid="stMetricValue"] {
+    color: #111111 !important;
+    font-weight: 800 !important;
+    font-size: 2.2rem !important;
+}
+
+/* Clean Execution Logs styling */
+.terminal-log {
+    background: #111111;
+    border-radius: 12px;
+    padding: 20px;
+    height: 350px;
+    overflow-y: auto;
+    font-family: 'Fira Code', 'Courier New', Courier, monospace;
+    font-weight: 500;
+    font-size: 13px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.terminal-log p {
+    margin: 4px 0;
+    font-family: 'Fira Code', 'Courier New', Courier, monospace;
+    line-height: 1.4;
+}
+
+.log-time {
+    color: #888888;
+    margin-right: 12px;
+}
+
+.log-success {
+    color: #00f5d4;
+}
+
+.log-error {
+    color: #ff595e;
+}
+
+.log-info {
+    color: #e0e0e0;
+}
+
+.log-warning {
+    color: #ffca3a;
+}
+
+/* Custom Header / Logo Area */
+.header-container {
+    padding: 2.5rem 0;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #eaeaea;
+}
+
+.header-container h1 {
+    color: #111111;
+    font-weight: 900;
+    margin-bottom: 0.2rem;
+    font-size: 3.2rem;
+    letter-spacing: -1.5px;
+}
+
+.header-container p {
+    color: #9b5de5;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 0;
+}
+
+/* Customize buttons */
+.stButton button {
+    background-color: #111111 !important;
+    color: white !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    padding: 0.5rem 1.5rem !important;
+    transition: all 0.2s ease !important;
+    border: none !important;
+}
+
+.stButton button:hover {
+    background-color: #9b5de5 !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(155, 93, 229, 0.3) !important;
+}
+
+/* Customize uploader */
+[data-testid="stFileUploadDropzone"] {
+    background-color: #ffffff !important;
+    border: 2px dashed #cccccc !important;
+    border-radius: 12px !important;
+    transition: border-color 0.2s ease !important;
+}
+
+[data-testid="stFileUploadDropzone"]:hover {
+    border-color: #9b5de5 !important;
+}
